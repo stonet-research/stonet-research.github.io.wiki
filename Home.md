@@ -1,5 +1,7 @@
 ## Welcome to the storage-systems wiki!
 
+[[life-of-a-file-IO]] 
+
 [[getting-started-with-storage-research]]
 
 [[qemu-setup-commands]]
