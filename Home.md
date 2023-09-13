@@ -1,6 +1,6 @@
 ## Welcome to the storage-systems wiki!
 
-[[life-of-a-file-IO]] 
+[[what-happens-when-a-file-is-read-written]] 
 
 [[getting-started-with-storage-research]]
 
