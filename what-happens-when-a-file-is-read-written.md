@@ -1,5 +1,6 @@
 We will build this page in a similar spirit to: [https://github.com/alex/what-happens-when](https://github.com/alex/what-happens-when)
 
+# The reading path 
 ## File Open
 
 ## Read systems call 
@@ -22,3 +23,5 @@ We will build this page in a similar spirit to: [https://github.com/alex/what-ha
 ## Completion of a block request 
 
 ## Completion notification back to the application 
+
+# The writing path 
