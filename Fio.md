@@ -1,5 +1,8 @@
 Notes on fio.
 
+# Useful links: 
+  * https://github.com/vincentkfu/fio-blog/wiki 
+
 # NUMA and CPU pinning
 It is advisable to use the same NUMA node for the fio threads as the node that is used for the storage devices used.
 This can be done with `numactl -N <x> -m <x> -C <x> fio ....` with x the node(s). However, while monitoring fio it was noticed that this is not always respected and threads spawned outside of the specified nodes. Therefore, it is recommended to set numa nodes from within fio (as well). This can be done with:
