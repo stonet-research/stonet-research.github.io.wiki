@@ -99,3 +99,31 @@ tmpfs           9.8G     0  9.8G   0% /dev/shm
 tmpfs           5.0M     0  5.0M   0% /run/lock
 tmpfs           2.0G     0  2.0G   0% /run/user/1000
 ```
+
+## Setup passthrough for NVMe
+
+Bind NVMe drive to vfio-pci
+```bash
+ls -l /sys/block/nvme2n2/device/device
+# lrwxrwxrwx 1 root root 0 Feb 17 15:26 /sys/block/nvme2n2/device/device -> ../../../0000:b0:00.0
+echo "0000:b0:00.0" | sudo tee /sys/bus/pci/drivers/nvme/unbind
+sudo modprobe vfio-pci
+lspci -n -s 0000:b0:00.0
+# b0:00.0 0108: 1b96:2600
+echo 1b96 2600 | sudo tee /sys/bus/pci/drivers/vfio-pci/new_id
+# Might error if already exists, ignore
+echo "0000:b0:00.0" | sudo tee /sys/bus/pci/drivers/vfio-pci/bind
+```
+
+Add the following to your qemu-system-x86 command:
+```
+-device vfio-pci,host=0000:b0:00.0
+```
+
+## Setup virtio for paravirtualized NVMe
+
+Add the following to your qemu-system-x86 command:
+```
+-blockdev node-name=drive0,driver=host_device,filename=/dev/nvme7n1,cache.direct=on,locking=off -device virtio-blk-pci,drive=drive0
+```
+This command works both for NVMe and ZNS.
