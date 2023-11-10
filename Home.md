@@ -4,11 +4,22 @@
 
 [[getting-started-with-storage-research]]
 
+
+### Using our infrastructure
+
 [[cluster-info]]
+
+### Benchmarking
+
+[[systems-storage-benchmarking]]
+
+[[Fio]]
+
+[[Tracing-with-BPF]]
 
 [[qemu-setup-commands]]
 
-[[systems-storage-benchmarking]]
+### Notes on specific technologies
 
 [[SPDK-notes]]
 
@@ -16,16 +27,16 @@
 
 [[F2FS-notes]]
 
-[[Fio]]
+[[fpga-tutorial]]
 
-[[misc]]
+### StoNet administration
+
+[[paper-planning-checklist]]
 
 [[paper-plans]]
 
-[[Tracing-with-BPF]]
-
-[[fpga-tutorial]]
-
 [[meeting-notes]]
 
-[[paper-planning-checklist]]
+### Other
+
+[[misc]]
