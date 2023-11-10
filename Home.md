@@ -1,8 +1,10 @@
-## Welcome to the storage-systems wiki!
+## Welcome to the storage-systems wiki
 
-[[what-happens-when-a-file-is-read-written]] 
+[[what-happens-when-a-file-is-read-written]]
 
 [[getting-started-with-storage-research]]
+
+[[cluster-info]]
 
 [[qemu-setup-commands]]
 
@@ -12,11 +14,11 @@
 
 [[RocksDB-notes]]
 
-[[F2FS-notes]] 
+[[F2FS-notes]]
 
-[[Fio]] 
+[[Fio]]
 
-[[misc]] 
+[[misc]]
 
 [[paper-plans]]
 
